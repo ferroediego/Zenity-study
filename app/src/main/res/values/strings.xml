@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FocusPro</string>
+    <string name="nav_dashboard">Painel</string>
+    <string name="nav_planning">Plano</string>
+    <string name="nav_timer">Foco</string>
+    <string name="nav_reviews">Revisões</string>
+    <string name="nav_edital">Edital</string>
+    <string name="nav_exams">Provas</string>
+    <string name="nav_stats">Métricas</string>
+    <string name="nav_history">Histórico</string>
+    <string name="cta_start_activity">Iniciar Atividade</string>
+    <string name="reset_data_button">Zerar Dados e Começar do Zero</string>
+    <string name="restore_demo_button">Restaurar Dados de Exemplo</string>
+    <string name="export_json_backup">Exportar Backup (JSON)</string>
+    <string name="import_json_backup">Importar Backup (JSON)</string>
+    <string name="export_csv">Exportar Histórico (CSV)</string>
+    <string name="export_pdf_report">Relatório em PDF</string>
+</resources>

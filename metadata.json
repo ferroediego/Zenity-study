@@ -1,0 +1,6 @@
+{
+  "name": "FocusPro",
+  "description": "Plataforma completa de gestão e controle de estudos de alta performance com ciclo inteligente, cronômetro Pomodoro, revisões espaçadas, flashcards, edital verticalizado, simulados e métricas avançadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
